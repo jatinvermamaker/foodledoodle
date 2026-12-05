@@ -1,0 +1,772 @@
+/* =========================================================
+   FOODLE DOODLE - COLOUR PALETTE & TYPOGRAPHY
+   ---------------------------------------------------------
+   Light Mode:
+   - Neutral Background:  #FAF6F0 (Warm Cream)
+   - Soft Tint Section:   #F2EAE0 (Sand)
+   - Card Surface:        #FFFFFF (White)
+   - Main Text:           #231A16 (Deep Espresso)
+   - Muted Text:          #5E514A (Warm Brown-Grey)
+   - Primary Accent:      #C84B31 (Terracotta Red)
+   - Primary Accent Hover:#A63A24 (Deep Terracotta)
+   - Dark Contrast Band:  #1E1916 (Rich Charcoal-Espresso)
+
+   Dark Mode (applied via body.dark-mode):
+   - Dark Background:     #161210
+   - Dark Surface:        #241E1B
+   - Dark Text:           #F5EFE6
+   - Dark Muted Text:     #C9BEB3
+   ========================================================= */
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: "Plus Jakarta Sans", Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    color: #231A16;
+    background-color: #FAF6F0;
+}
+
+::selection {
+    background-color: #C84B31;
+    color: #FFFFFF;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Consistent max-width container */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* =========================================================
+   NAVBAR (Sticky + Mobile Menu)
+   ========================================================= */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #FAF6F0;
+    border-bottom: 1px solid #E4D9CC;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    gap: 12px;
+}
+
+.brand-name {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #231A16;
+}
+
+.nav-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.menu-toggle {
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border: 1px solid #231A16;
+    border-radius: 999px;
+    background-color: #FFFFFF;
+    color: #231A16;
+    cursor: pointer;
+}
+
+.nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+    padding-top: 14px;
+    border-top: 1px solid #E4D9CC;
+}
+
+/* Added by script.js when mobile menu is opened */
+.nav-links.open {
+    display: flex;
+}
+
+.nav-link {
+    font-size: 16px;
+    font-weight: 500;
+    color: #5E514A;
+    padding: 6px 4px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #C84B31;
+    font-weight: 700;
+}
+
+/* =========================================================
+   BUTTONS & CTAs
+   ========================================================= */
+.btn-primary {
+    display: inline-block;
+    background-color: #C84B31;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 12px 24px;
+    border: 2px solid #C84B31;
+    border-radius: 999px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background-color: #A63A24;
+    border-color: #A63A24;
+}
+
+.btn-secondary {
+    display: inline-block;
+    background-color: transparent;
+    color: #231A16;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 12px 24px;
+    border: 2px solid #231A16;
+    border-radius: 999px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.btn-secondary:hover {
+    background-color: #231A16;
+    color: #FFFFFF;
+}
+
+.btn-secondary-light {
+    color: #FAF6F0;
+    border-color: #FAF6F0;
+}
+
+.btn-secondary-light:hover {
+    background-color: #FAF6F0;
+    color: #1E1916;
+}
+
+.btn-outline {
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border: 1px solid #C84B31;
+    border-radius: 999px;
+    background-color: transparent;
+    color: #C84B31;
+    cursor: pointer;
+}
+
+.btn-outline:hover {
+    background-color: #C84B31;
+    color: #FFFFFF;
+}
+
+.btn-full {
+    display: block;
+}
+
+/* =========================================================
+   TYPOGRAPHY & SECTIONS
+   (Visual Hierarchy: Title 42px, Subheading 24px, Body 16px)
+   ========================================================= */
+.eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    color: #C84B31;
+    letter-spacing: 1px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.eyebrow-light {
+    color: #F2A679;
+}
+
+.hero-title {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 40px;
+    line-height: 1.15;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.accent-italic {
+    font-style: italic;
+    color: #C84B31;
+}
+
+.hero-subtitle,
+.section-intro,
+.body-copy {
+    font-size: 16px;
+    color: #5E514A;
+    max-width: 540px;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+.section-title {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 24px;
+    line-height: 1.3;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.section-title-light {
+    color: #FAF6F0;
+}
+
+.section-intro-light {
+    color: #D5C8BD;
+}
+
+.hero-section,
+.page-header {
+    padding-top: 48px;
+    padding-bottom: 56px;
+}
+
+.section-light {
+    padding-top: 56px;
+    padding-bottom: 56px;
+    background-color: #FAF6F0;
+}
+
+.section-tint {
+    padding-top: 56px;
+    padding-bottom: 56px;
+    background-color: #F2EAE0;
+}
+
+.section-dark {
+    padding-top: 64px;
+    padding-bottom: 64px;
+    background-color: #1E1916;
+    color: #FAF6F0;
+}
+
+/* =========================================================
+   HERO & TWO-COLUMN LAYOUTS
+   ========================================================= */
+.hero-layout,
+.two-col-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    align-items: center;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.hero-meta {
+    font-size: 14px;
+    color: #5E514A;
+    margin: 0;
+}
+
+.hero-image,
+.story-image {
+    border-radius: 16px;
+    box-shadow: 0 12px 28px rgba(35, 26, 22, 0.14);
+}
+
+/* =========================================================
+   CARDS & GRIDS
+   ========================================================= */
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.dish-card,
+.info-card,
+.review-card,
+.form-card {
+    background-color: #FFFFFF;
+    border-radius: 14px;
+    border: 1px solid #E8DFD3;
+    box-shadow: 0 6px 18px rgba(35, 26, 22, 0.06);
+}
+
+.dish-card:hover,
+.info-card:hover,
+.review-card:hover {
+    border-color: #C84B31;
+    box-shadow: 0 10px 24px rgba(35, 26, 22, 0.12);
+}
+
+.dish-card-dark {
+    background-color: #2A231F;
+    border-color: #3D332D;
+    color: #FAF6F0;
+}
+
+.card-image {
+    width: 100%;
+    border-radius: 14px 14px 0 0;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.info-card,
+.review-card,
+.form-card {
+    padding: 24px;
+}
+
+.card-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.card-title {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.price-tag {
+    font-weight: 700;
+    color: #C84B31;
+    font-size: 16px;
+}
+
+.dish-card-dark .price-tag {
+    color: #F2A679;
+}
+
+.card-desc {
+    font-size: 15px;
+    color: #5E514A;
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+.dish-card-dark .card-desc {
+    color: #D5C8BD;
+}
+
+.step-number {
+    display: inline-block;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #C84B31;
+    margin-bottom: 8px;
+}
+
+.review-quote {
+    font-style: italic;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.reviewer-name {
+    font-size: 16px;
+    margin: 0;
+}
+
+.reviewer-role {
+    font-size: 14px;
+    color: #5E514A;
+    margin: 4px 0 0 0;
+}
+
+.section-cta-center {
+    text-align: center;
+    margin-top: 32px;
+}
+
+.cta-banner {
+    text-align: left;
+    background-color: #FFFFFF;
+    border: 1px solid #E8DFD3;
+    border-radius: 16px;
+    padding: 32px 24px;
+    box-shadow: 0 6px 18px rgba(35, 26, 22, 0.06);
+}
+
+/* =========================================================
+   MENU FILTER BAR (Controlled by script.js)
+   ========================================================= */
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.filter-btn {
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 18px;
+    border: 1px solid #D6C8B8;
+    border-radius: 999px;
+    background-color: #FFFFFF;
+    color: #231A16;
+    cursor: pointer;
+}
+
+.filter-btn:hover {
+    border-color: #C84B31;
+    color: #C84B31;
+}
+
+.filter-btn.active {
+    background-color: #C84B31;
+    border-color: #C84B31;
+    color: #FFFFFF;
+}
+
+.item-count {
+    font-size: 14px;
+    color: #5E514A;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.category-badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    color: #C84B31;
+    background-color: #F9E6E0;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+}
+
+/* Used by script.js to hide non-matching menu items */
+.hidden-item {
+    display: none;
+}
+
+/* =========================================================
+   TABLE (About Page - Module 3.17)
+   ========================================================= */
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    border: 1px solid #E4D9CC;
+}
+
+.info-table th,
+.info-table td {
+    text-align: left;
+    padding: 14px 16px;
+    border-bottom: 1px solid #E4D9CC;
+}
+
+.info-table thead th {
+    background-color: #1E1916;
+    color: #FAF6F0;
+}
+
+.info-table tbody tr:nth-of-type(even) {
+    background-color: #FAF6F0;
+}
+
+/* =========================================================
+   CONTACT LIST & FORM (Module 3.13–3.16)
+   ========================================================= */
+.contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 24px 0;
+}
+
+.contact-list li {
+    margin-bottom: 12px;
+}
+
+.contact-list a {
+    color: #C84B31;
+    font-weight: 600;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    font-family: inherit;
+    font-size: 16px;
+    padding: 12px 14px;
+    border: 1px solid #D6C8B8;
+    border-radius: 8px;
+    background-color: #FAF6F0;
+    color: #231A16;
+}
+
+.form-checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* =========================================================
+   STICKY WHATSAPP CTA & FOOTER
+   ========================================================= */
+.sticky-whatsapp {
+    position: fixed;
+    bottom: 16px;
+    right: 16px;
+    z-index: 90;
+    background-color: #1F7A4C;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 12px 18px;
+    border-radius: 999px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.sticky-whatsapp:hover {
+    background-color: #165E39;
+}
+
+.site-footer {
+    background-color: #1E1916;
+    color: #D5C8BD;
+    padding-top: 48px;
+    padding-bottom: 84px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+}
+
+.footer-brand {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #FAF6F0;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.footer-heading {
+    font-size: 16px;
+    font-weight: 700;
+    color: #FAF6F0;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.footer-text {
+    font-size: 14px;
+    max-width: 320px;
+    margin: 0;
+}
+
+.footer-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-list li {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.footer-list a:hover {
+    color: #F2A679;
+}
+
+.footer-bottom {
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid #3D332D;
+    font-size: 14px;
+}
+
+/* =========================================================
+   DARK MODE STYLES (Toggled by script.js on <body>)
+   ========================================================= */
+body.dark-mode {
+    background-color: #161210;
+    color: #F5EFE6;
+}
+
+body.dark-mode .site-header {
+    background-color: #161210;
+    border-bottom-color: #332B26;
+}
+
+body.dark-mode .brand-name,
+body.dark-mode .menu-toggle,
+body.dark-mode .btn-secondary {
+    color: #F5EFE6;
+    border-color: #F5EFE6;
+}
+
+body.dark-mode .menu-toggle {
+    background-color: #241E1B;
+}
+
+body.dark-mode .nav-link,
+body.dark-mode .hero-subtitle,
+body.dark-mode .section-intro,
+body.dark-mode .body-copy,
+body.dark-mode .card-desc,
+body.dark-mode .hero-meta,
+body.dark-mode .reviewer-role,
+body.dark-mode .item-count {
+    color: #C9BEB3;
+}
+
+body.dark-mode .nav-link.active,
+body.dark-mode .nav-link:hover {
+    color: #F2A679;
+}
+
+body.dark-mode .section-light {
+    background-color: #161210;
+}
+
+body.dark-mode .section-tint {
+    background-color: #1E1916;
+}
+
+body.dark-mode .dish-card,
+body.dark-mode .info-card,
+body.dark-mode .review-card,
+body.dark-mode .form-card,
+body.dark-mode .cta-banner,
+body.dark-mode .info-table,
+body.dark-mode .filter-btn {
+    background-color: #241E1B;
+    border-color: #3D332D;
+    color: #F5EFE6;
+}
+
+body.dark-mode .filter-btn.active {
+    background-color: #C84B31;
+    border-color: #C84B31;
+    color: #FFFFFF;
+}
+
+body.dark-mode .info-table tbody tr:nth-of-type(even) {
+    background-color: #1E1916;
+}
+
+body.dark-mode .form-group input {
+    background-color: #161210;
+    border-color: #4A3E37;
+    color: #F5EFE6;
+}
+
+/* =========================================================
+   RESPONSIVE BREAKPOINTS (Mobile-First min-width)
+   ========================================================= */
+@media (min-width: 768px) {
+    .hero-title {
+        font-size: 46px;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        width: auto;
+        padding-top: 0;
+        border-top: none;
+        gap: 22px;
+    }
+
+    .nav-controls {
+        order: 3;
+    }
+
+    .hero-layout,
+    .two-col-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .site-footer {
+        padding-bottom: 48px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

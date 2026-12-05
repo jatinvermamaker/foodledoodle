@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Foodle Doodle Cloud Kitchen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="index.html" class="brand-name">Foodle Doodle</a>
+
+            <div class="nav-controls">
+                <button type="button" id="theme-toggle" class="btn-outline">Dark Mode</button>
+                <button type="button" id="menu-toggle" class="menu-toggle">Menu</button>
+            </div>
+
+            <nav id="nav-links" class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="https://wa.me/918840748538?text=Hi%20Foodle%20Doodle%2C%20I%20would%20like%20to%20place%20an%20order." class="btn-primary nav-cta">Order Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <p class="eyebrow">Get In Touch</p>
+                <h1 class="hero-title">Contact &amp; Orders</h1>
+                <p class="hero-subtitle">Order directly on WhatsApp or send us a message for feedback and group orders.</p>
+            </div>
+        </section>
+
+        <!-- Contact Details + Form -->
+        <section class="section-light">
+            <div class="container two-col-layout">
+                <!-- Left Column: Direct Details -->
+                <div class="contact-details-box">
+                    <h2 class="section-title">Direct Details</h2>
+                    <ul class="contact-list">
+                        <li><strong>Phone / WhatsApp:</strong> <a href="tel:+918840748538">+91 88407 48538</a></li>
+                        <li><strong>Opening Hours:</strong> Daily, 10:00 AM &ndash; 11:00 PM</li>
+                        <li><strong>Location:</strong> Khan Market, New Delhi</li>
+                        <li><strong>Email:</strong> [TO REPLACE: owner-email@example.com]</li>
+                    </ul>
+
+                    <div class="hero-actions">
+                        <a href="https://wa.me/918840748538?text=Hi%20Foodle%20Doodle%2C%20I%20have%20a%20question." class="btn-primary">Chat on WhatsApp</a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Khan+Market+New+Delhi" class="btn-secondary">Open in Google Maps</a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Working Inquiry Form -->
+                <div class="form-card">
+                    <h2 class="section-title">Send a Message</h2>
+                    <form id="contact-form" action="mailto:[TO REPLACE: owner-email@example.com]" method="post" enctype="text/plain">
+                        <div class="form-group">
+                            <label for="customer-name">Full Name *</label>
+                            <input type="text" id="customer-name" name="name" minlength="2" maxlength="60" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customer-email">Email Address *</label>
+                            <input type="email" id="customer-email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customer-phone">Phone Number</label>
+                            <input type="number" id="customer-phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customer-message">Your Message or Order Note *</label>
+                            <input type="text" id="customer-message" name="message" minlength="5" maxlength="250" required>
+                        </div>
+
+                        <div class="form-checkbox-group">
+                            <input type="checkbox" id="bulk-order" name="bulk_order" value="yes">
+                            <label for="bulk-order">This is a bulk or group order inquiry</label>
+                        </div>
+
+                        <button type="submit" class="btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <a href="https://wa.me/918840748538?text=Hi%20Foodle%20Doodle%2C%20I%20want%20to%20order." class="sticky-whatsapp">Order on WhatsApp</a>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <p class="footer-brand">Foodle Doodle</p>
+                <p class="footer-text">Cloud kitchen serving fresh meals for 2 years in Khan Market, New Delhi.</p>
+            </div>
+
+            <div>
+                <p class="footer-heading">Quick Links</p>
+                <ul class="footer-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <p class="footer-heading">Hours &amp; Contact</p>
+                <ul class="footer-list">
+                    <li>Daily: 10:00 AM &ndash; 11:00 PM</li>
+                    <li>Khan Market, New Delhi</li>
+                    <li><a href="tel:+918840748538">+91 88407 48538</a></li>
+                    <li><a href="https://wa.me/918840748538">WhatsApp Direct</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Foodle Doodle. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

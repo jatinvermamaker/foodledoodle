@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Foodle Doodle Cloud Kitchen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="index.html" class="brand-name">Foodle Doodle</a>
+
+            <div class="nav-controls">
+                <button type="button" id="theme-toggle" class="btn-outline">Dark Mode</button>
+                <button type="button" id="menu-toggle" class="menu-toggle">Menu</button>
+            </div>
+
+            <nav id="nav-links" class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link active">Menu</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="https://wa.me/918840748538?text=Hi%20Foodle%20Doodle%2C%20I%20would%20like%20to%20place%20an%20order." class="btn-primary nav-cta">Order Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <p class="eyebrow">Fresh Daily &bull; 10:00 AM &ndash; 11:00 PM</p>
+                <h1 class="hero-title">Our Menu</h1>
+                <p class="hero-subtitle">Filter by category and tap any dish to order directly on WhatsApp.</p>
+            </div>
+        </section>
+
+        <!-- Menu Filter & Items -->
+        <section class="section-light">
+            <div class="container">
+                <h2 class="section-title">Browse by Category</h2>
+
+                <!-- Category Filter Buttons (Controlled by script.js) -->
+                <div class="filter-bar" id="filter-bar">
+                    <button type="button" class="filter-btn active" data-category="all">All Items</button>
+                    <button type="button" class="filter-btn" data-category="starters">Starters</button>
+                    <button type="button" class="filter-btn" data-category="mains">Mains</button>
+                    <button type="button" class="filter-btn" data-category="combos">Combos</button>
+                    <button type="button" class="filter-btn" data-category="beverages">Beverages</button>
+                </div>
+
+                <p id="item-count" class="item-count">Showing all 6 menu items</p>
+
+                <!-- Menu Cards Grid -->
+                <div class="card-grid" id="menu-grid">
+                    <!-- Starters -->
+                    <article class="dish-card menu-item" data-category="starters">
+                        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&h=520&q=80" alt="Smoky Paneer Tikka platter" width="400" height="260" class="card-image">
+                        <div class="card-body">
+                            <span class="category-badge">Starters</span>
+                            <div class="card-header-row">
+                                <h3 class="card-title">Smoky Paneer Tikka</h3>
+                                <span class="price-tag">&#8377;260</span>
+                            </div>
+                            <p class="card-desc">Char-grilled cottage cheese cubes marinated in hung curd and spices, served with mint chutney.</p>
+                            <a href="https://wa.me/918840748538?text=Hi%20Foodle%20Doodle%2C%20I%20want%20to%20order%20Smoky%20Paneer%20Tikka%20(Rs.%20260)." class="btn-primary btn-full">Order on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="dish-card menu-item" data-category="starters">
+                        <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&w=800&h=520&q=80" alt="Margherita Cheese Flatbread" width="400" height="260" class="card-image">
+                        <div class="card-body">
+                            <span class="category-badge">Starters</span>
+                            <div class="card-header-row">
+                                <h3 class="card-title">Margherita Flatbread</h3>
+                                <span class="price-tag">&#8377;290</span>
+                            </div>
+                            <p class="card-desc">Crisp oven-baked flatbread with rich tomato sauce, fresh basil, and melted mozzarella.</p>
+                            <a href="https://wa.me/918840748538?text=Hi%20Foodle%20Doodle%2C%20I%20want%20to%20order%20Margherita%20Flatbread%20(Rs.%20290)." class="btn-primary btn-full">Order on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <!-- Mains -->
+                    <article class="dish-card menu-item" data-category="mains">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&h=520&q=80" alt="Creamy Alfredo Penne Pasta" width="400" height="260" class="card-image">
+                        <div class="card-body">
+                            <span class="category-badge">Mains</span>
+                            <div class="card-header-row">
+                                <h3 class="card-title">Creamy Alfredo Pasta</h3>
+                                <span class="price-tag">&#8377;310</span>
+                            </div>
+                            <p class="card-desc">Penne tossed in creamy garlic parmesan sauce with olives, bell peppers, and Italian herbs.</p>
+                            <a href="https://wa.me/918840748538?text=Hi%20Foodle%20Doodle%2C%20I%20want%20to%20order%20Creamy%20Alfredo%20Pasta%20(Rs.%20310)." class="btn-primary btn-full">Order on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="dish-card menu-item" data-category="mains">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&h=520&q=80" alt="Classic Butter Chicken Rice Bowl" width="400" height="260" class="card-image">
+                        <div class="card-body">
+                            <span class="category-badge">Mains</span>
+                            <div class="card-header-row">
+                                <h3 class="card-title">Butter Chicken Bowl</h3>
+                                <span class="price-tag">&#8377;340</span>
+                            </div>
+                            <p class="card-desc">Slow-simmered tomato makhani gravy with tender chicken tikka, served over fragrant jeera rice.</p>
+                            <a href="https://wa.me/918840748538?text=Hi%20Foodle%20Doodle%2C%20I%20want%20to%20order%20Butter%20Chicken%20Bowl%20(Rs.%20340)." class="btn-primary btn-full">Order on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <!-- Combos -->
+                    <article class="dish-card menu-item" data-category="combos">
+                        <img src="https://images.unsplash.com/photo-1567337710282-00832b415979?auto=format&fit=crop&w=800&h=520&q=80" alt="South Delhi Executive Thali Combo" width="400" height="260" class="card-image">
+                        <div class="card-body">
+                            <span class="category-badge">Combos</span>
+                            <div class="card-header-row">
+                                <h3 class="card-title">Executive Thali</h3>
+                                <span class="price-tag">&#8377;280</span>
+                            </div>
+                            <p class="card-desc">Complete meal with Dal Makhani, Paneer Lababdar, jeera rice, 2 butter rotis, salad, and raita.</p>
+                            <a href="https://wa.me/918840748538?text=Hi%20Foodle%20Doodle%2C%20I%20want%20to%20order%20Executive%20Thali%20(Rs.%20280)." class="btn-primary btn-full">Order on WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <!-- Beverages -->
+                    <article class="dish-card menu-item" data-category="beverages">
+                        <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=800&h=520&q=80" alt="Classic Cold Coffee" width="400" height="260" class="card-image">
+                        <div class="card-body">
+                            <span class="category-badge">Beverages</span>
+                            <div class="card-header-row">
+                                <h3 class="card-title">Classic Cold Coffee</h3>
+                                <span class="price-tag">&#8377;140</span>
+                            </div>
+                            <p class="card-desc">Chilled house-brewed espresso blended smooth with creamy milk and light cocoa dusting.</p>
+                            <a href="https://wa.me/918840748538?text=Hi%20Foodle%20Doodle%2C%20I%20want%20to%20order%20Classic%20Cold%20Coffee%20(Rs.%20140)." class="btn-primary btn-full">Order on WhatsApp</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Group Order CTA -->
+        <section class="section-tint">
+            <div class="container cta-banner">
+                <h2 class="section-title">Ordering for a Group or Office?</h2>
+                <p class="section-intro">Message us directly on WhatsApp for quick combo orders and group deliveries around New Delhi.</p>
+                <a href="https://wa.me/918840748538?text=Hi%20Foodle%20Doodle%2C%20I%20want%20to%20enquire%20about%20a%20group%20order." class="btn-primary">Message Us on WhatsApp</a>
+            </div>
+        </section>
+    </main>
+
+    <a href="https://wa.me/918840748538?text=Hi%20Foodle%20Doodle%2C%20I%20want%20to%20order." class="sticky-whatsapp">Order on WhatsApp</a>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <p class="footer-brand">Foodle Doodle</p>
+                <p class="footer-text">Cloud kitchen serving fresh meals for 2 years in Khan Market, New Delhi.</p>
+            </div>
+
+            <div>
+                <p class="footer-heading">Quick Links</p>
+                <ul class="footer-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <p class="footer-heading">Hours &amp; Contact</p>
+                <ul class="footer-list">
+                    <li>Daily: 10:00 AM &ndash; 11:00 PM</li>
+                    <li>Khan Market, New Delhi</li>
+                    <li><a href="tel:+918840748538">+91 88407 48538</a></li>
+                    <li><a href="https://wa.me/918840748538">WhatsApp Direct</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Foodle Doodle. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
